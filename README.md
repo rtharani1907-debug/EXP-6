@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="1035" height="1367" alt="6 cir" src="https://github.com/user-attachments/assets/09265d96-1f5e-4d5d-90e9-119e0d5fd80e" />
+<img width="1367" height="1035" alt="6 cir" src="https://github.com/user-attachments/assets/b040beba-38f9-49fa-b9c5-23cf68d2b5e4" />
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -68,12 +68,10 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## OBSERVATION TABLE
 
 ### A. Positive displacement of core
-<img width="416" height="1445" alt="6 pos" src="https://github.com/user-attachments/assets/c5a8e587-5c32-467c-bf76-10dc448e0cea" />
-
+<img width="1445" height="416" alt="6 pos" src="https://github.com/user-attachments/assets/b1e0bd75-55c7-4768-9398-c297d7adfc23" />
 
 ### B. Negative displacement of core
-<img width="233" height="1426" alt="6 neg" src="https://github.com/user-attachments/assets/b87cd7b0-20db-439d-9f5e-16bf2bc43c16" />
-
+<img width="1426" height="233" alt="6 neg" src="https://github.com/user-attachments/assets/884b9ea5-6b11-4a67-8221-54fc159ae09e" />
 
 ## FORMULA
 
@@ -84,9 +82,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
-
-<img width="967" height="1600" alt="6 p graph" src="https://github.com/user-attachments/assets/e50fd6bc-f47c-40dd-8c63-c19938b3313f" />
-<img width="636" height="1366" alt="6 n graph" src="https://github.com/user-attachments/assets/d119482e-4601-41b3-b5c9-7b011af8f3c1" />
+<img width="1600" height="967" alt="6 p graph" src="https://github.com/user-attachments/assets/a737ac10-85f3-48bc-b54c-0cb38dcc921f" />
+<img width="1366" height="636" alt="6 n graph" src="https://github.com/user-attachments/assets/ce445483-da86-47b0-9ce6-ff085f358e4d" />
 
 
 **Figure 4:** LVDT characteristics
